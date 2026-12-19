@@ -1,5 +1,7 @@
 import { ArrowUpRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
 
+const email = "grok369f@gmail.com";
+
 export default function Contact() {
   return (
     <section className="page-wrap inner-page contact-page">
@@ -9,8 +11,8 @@ export default function Contact() {
         <p className="lead">Have a thoughtful project, an interesting challenge, or an idea worth exploring?</p>
         <div>
           <p>I’m interested in conversations that lead somewhere meaningful — collaborations, experiments, ambitious ideas and useful problems to solve.</p>
-          <a className="button primary mail-button" href="mailto:hello@grok.dev"><Mail size={16} /> Start a conversation <ArrowUpRight size={16} /></a>
-          <small className="placeholder-note">The email address is a temporary placeholder and needs your preferred public contact address.</small>
+          <a className="button primary mail-button" href={`mailto:${email}`}><Mail size={16} /> Email me <ArrowUpRight size={16} /></a>
+          <a className="contact-email" href={`mailto:${email}`}>{email}</a>
         </div>
       </div>
       <div className="contact-socials">
