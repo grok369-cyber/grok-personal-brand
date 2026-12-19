@@ -28,3 +28,22 @@
 @keyframes blueprint-reveal{to{opacity:1}}
 @media(max-width:640px){.blueprint-media{min-height:220px}}
 @media(prefers-reduced-motion:reduce){.blueprint-skeleton{animation:none}.blueprint-media img{animation:none;opacity:1}}
+
+
+/* Route-level loading: preserve layout while the next page is prepared. */
+.loading-page{width:min(var(--max),calc(100% - 56px));min-height:68vh;margin:0 auto;padding:100px 0 120px}
+.loading-kicker{width:150px;height:10px;margin-bottom:36px}
+.loading-heading{width:min(620px,82%);height:clamp(48px,7vw,82px);margin-bottom:18px}
+.loading-heading.short{width:min(390px,62%);margin-bottom:38px}
+.loading-copy{width:min(560px,90%);height:13px;margin:12px 0}
+.loading-copy.short{width:min(380px,68%)}
+.loading-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:58px}
+.loading-card{height:230px;border:1px solid var(--line);padding:22px;background:linear-gradient(145deg,#181226,#0c0b17)}
+.loading-card-media{height:110px;margin-bottom:22px}
+.loading-line{height:10px;width:72%;margin:10px 0}
+.loading-line.short{width:42%}
+.skeleton-block{position:relative;overflow:hidden;border-radius:5px;background:linear-gradient(100deg,#171329 20%,#30204a 38%,#171329 58%);background-size:220% 100%;animation:skeleton-shimmer 1.4s ease-in-out infinite}
+.skeleton-block::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#ffffff08,transparent);transform:translateX(-100%);animation:skeleton-sweep 1.6s ease-in-out infinite}
+@keyframes skeleton-sweep{to{transform:translateX(100%)}}
+@media(max-width:640px){.loading-page{width:calc(100% - 32px);padding:72px 0 80px}.loading-grid{grid-template-columns:1fr;margin-top:38px}.loading-card{height:170px}.loading-card-media{height:65px}}
+@media(prefers-reduced-motion:reduce){.skeleton-block,.skeleton-block::after{animation:none}}
