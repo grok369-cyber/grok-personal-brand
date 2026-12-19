@@ -5,7 +5,7 @@ import BrandArtwork from "@/components/BrandArtwork";
 export default function Home() {
   return (
     <>
-      <section className="hero page-wrap">
+      <section className="hero page-wrap" data-reveal="fade">
         <div className="eyebrow"><i /> GROK-ORE SUPER INTELLIGENCE · INDEPENDENT BUILDER</div>
         <div className="hero-grid">
           <div>
@@ -24,7 +24,7 @@ export default function Home() {
         <div className="hero-bottom"><span>01 / A NEW PERSPECTIVE</span><span>EXPLORE THE SITE ↓</span></div>
       </section>
 
-      <section className="statement">
+      <section className="statement" data-reveal="up">
         <div className="page-wrap statement-inner">
           <span className="micro-label">THE CORE IDEA</span>
           <h2>Technology is the medium.<br /><em>Intelligence is how we use it.</em></h2>
@@ -32,12 +32,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="page-wrap home-paths">
+      <section className="page-wrap home-paths" data-reveal="up">
         <div className="section-top"><span>EXPLORE GROK-ORE</span><span>01 — 03</span></div>
         <div className="path-grid">
-          <Link href="/about"><small>01 / THE PERSON</small><h3>What drives me</h3><p>The thinking, principles and curiosity behind the work.</p><ArrowUpRight aria-hidden="true" /></Link>
-          <Link href="/capabilities"><small>02 / THE PRACTICE</small><h3>What I explore</h3><p>Technology, creative systems and building useful products.</p><ArrowUpRight aria-hidden="true" /></Link>
-          <Link href="/work"><small>03 / THE OUTPUT</small><h3>What I build</h3><p>Selected projects, experiments and things taking shape.</p><ArrowUpRight aria-hidden="true" /></Link>
+          <Link data-reveal="up" href="/about"><small>01 / THE PERSON</small><h3>What drives me</h3><p>The thinking, principles and curiosity behind the work.</p><ArrowUpRight aria-hidden="true" /></Link>
+          <Link data-reveal="up" href="/capabilities"><small>02 / THE PRACTICE</small><h3>What I explore</h3><p>Technology, creative systems and building useful products.</p><ArrowUpRight aria-hidden="true" /></Link>
+          <Link data-reveal="up" href="/work"><small>03 / THE OUTPUT</small><h3>What I build</h3><p>Selected projects, experiments and things taking shape.</p><ArrowUpRight aria-hidden="true" /></Link>
         </div>
       </section>
     </>
