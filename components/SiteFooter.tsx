@@ -1,4 +1,26 @@
-import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Github, Instagram, Linkedin } from "lucide-react";
-export default function SiteFooter(){return <footer className="site-footer"><div className="footer-main"><Link href="/" className="brand"><Image src="/brand/grokore-emblem.webp" alt="" width={40} height={40}/><span>GROKORE<span className="brand-dot">.</span></span></Link><p>More than tech.<br/><strong>It’s intelligence.</strong></p><div className="socials"><a href="https://github.com/grok369-cyber" aria-label="GitHub"><Github/></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><Linkedin/></a><a href="https://www.instagram.com/" aria-label="Instagram"><Instagram/></a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} GROKORE · SUPER INTELLIGENCE</span><span>IDEAS INTO IMPACT <ArrowUpRight size={12}/></span></div></footer>}
+import Link from "next/link";
+import { ArrowUpRight, Github } from "lucide-react";
+
+export default function SiteFooter() {
+  return (
+    <footer className="site-footer">
+      <div className="footer-main">
+        <Link href="/" className="brand" aria-label="Grok-ore home">
+          <Image src="/brand/grokore-emblem.webp" alt="" width={40} height={40} />
+          <span>GROK-ORE<span className="brand-dot">.</span></span>
+        </Link>
+        <p>More than tech.<br /><strong>It’s intelligence.</strong></p>
+        <div className="socials">
+          <a href="https://github.com/grok369-cyber" aria-label="GitHub">
+            <Github aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+      <div className="footer-bottom">
+        <span>© {new Date().getFullYear()} GROK-ORE · SUPER INTELLIGENCE</span>
+        <span>IDEAS INTO IMPACT <ArrowUpRight size={12} aria-hidden="true" /></span>
+      </div>
+    </footer>
+  );
+}
