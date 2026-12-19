@@ -1,3 +1,45 @@
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";\nimport BrandArtwork from "@/components/BrandArtwork";
-export default function Home(){return <><section className="hero page-wrap"><div className="eyebrow"><i/> GROKORE SUPER INTELLIGENCE · INDEPENDENT BUILDER</div><div className="hero-grid"><div><p className="micro-label">TECHNOLOGY × CREATIVITY × ENTREPRENEURSHIP</p><h1>More than tech.<br/><span className="gradient">It’s intelligence.</span></h1><p className="lead">I’m GroKore — exploring the frontier where ambitious ideas, emerging technology and creative thinking become meaningful things.</p><div className="actions"><Link className="button primary" href="/work">Explore the work <ArrowUpRight size={16}/></Link><Link className="text-link" href="/about">Discover the mind <ArrowDown size={15}/></Link></div></div><div className="hero-emblem"><BrandArtwork className="hero-brand-art" priority alt="GroKore Super Intelligence emblem from the supplied brand artwork"/></div></div><div className="hero-bottom"><span>01 / A NEW PERSPECTIVE</span><span>SCROLL TO EXPLORE ↓</span></div></section><section className="statement"><div className="page-wrap statement-inner"><span className="micro-label">THE CORE IDEA</span><h2>Technology is the medium.<br/><em>Intelligence is how we use it.</em></h2><p>Curiosity is the starting point. Creation is the outcome.</p></div></section><section className="page-wrap home-paths"><div className="section-top"><span>EXPLORE GROKORE</span><span>01 — 04</span></div><div className="path-grid"><Link href="/about"><small>01 / THE PERSON</small><h3>What drives me</h3><p>The thinking, principles and curiosity behind the work.</p><ArrowUpRight/></Link><Link href="/capabilities"><small>02 / THE PRACTICE</small><h3>What I explore</h3><p>Technology, creative systems and building useful products.</p><ArrowUpRight/></Link><Link href="/work"><small>03 / THE OUTPUT</small><h3>What I build</h3><p>Selected projects, experiments and things taking shape.</p><ArrowUpRight/></Link></div></section></>}
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import BrandArtwork from "@/components/BrandArtwork";
+
+export default function Home() {
+  return (
+    <>
+      <section className="hero page-wrap">
+        <div className="eyebrow"><i /> GROK-ORE SUPER INTELLIGENCE · INDEPENDENT BUILDER</div>
+        <div className="hero-grid">
+          <div>
+            <p className="micro-label">TECHNOLOGY × CREATIVITY × ENTREPRENEURSHIP</p>
+            <h1>More than tech.<br /><span className="gradient">It’s intelligence.</span></h1>
+            <p className="lead">I’m Grok-ore — exploring the frontier where ambitious ideas, emerging technology and creative thinking become meaningful things.</p>
+            <div className="actions">
+              <Link className="button primary" href="/work">Explore the work <ArrowUpRight size={16} /></Link>
+              <Link className="text-link" href="/about">Discover the mind <ArrowDown size={15} /></Link>
+            </div>
+          </div>
+          <div className="hero-emblem">
+            <BrandArtwork className="hero-brand-art" priority alt="Grok-ore Super Intelligence emblem from the supplied brand artwork" />
+          </div>
+        </div>
+        <div className="hero-bottom"><span>01 / A NEW PERSPECTIVE</span><span>EXPLORE THE SITE ↓</span></div>
+      </section>
+
+      <section className="statement">
+        <div className="page-wrap statement-inner">
+          <span className="micro-label">THE CORE IDEA</span>
+          <h2>Technology is the medium.<br /><em>Intelligence is how we use it.</em></h2>
+          <p>Curiosity is the starting point. Creation is the outcome.</p>
+        </div>
+      </section>
+
+      <section className="page-wrap home-paths">
+        <div className="section-top"><span>EXPLORE GROK-ORE</span><span>01 — 03</span></div>
+        <div className="path-grid">
+          <Link href="/about"><small>01 / THE PERSON</small><h3>What drives me</h3><p>The thinking, principles and curiosity behind the work.</p><ArrowUpRight aria-hidden="true" /></Link>
+          <Link href="/capabilities"><small>02 / THE PRACTICE</small><h3>What I explore</h3><p>Technology, creative systems and building useful products.</p><ArrowUpRight aria-hidden="true" /></Link>
+          <Link href="/work"><small>03 / THE OUTPUT</small><h3>What I build</h3><p>Selected projects, experiments and things taking shape.</p><ArrowUpRight aria-hidden="true" /></Link>
+        </div>
+      </section>
+    </>
+  );
+}
