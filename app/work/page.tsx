@@ -35,12 +35,12 @@ const projects = [
 export default function Work() {
   return (
     <section className="page-wrap inner-page">
-      <p className="eyebrow"><i /> 03 / SELECTED WORK</p>
-      <h1>Ideas made<br /><span className="gradient">tangible.</span></h1>
-      <p className="page-intro">A selection of projects, systems and explorations. The work is always evolving — this is a snapshot, not the finish line.</p>
+      <p className="eyebrow" data-reveal="up"><i /> 03 / SELECTED WORK</p>
+      <h1 data-reveal="up">Ideas made<br /><span className="gradient">tangible.</span></h1>
+      <p className="page-intro" data-reveal="up">A selection of projects, systems and explorations. The work is always evolving — this is a snapshot, not the finish line.</p>
       <div className="work-grid">
         {projects.map((project) => (
-          <article className="work-card" key={project.n}>
+          <article data-reveal="up" className="work-card" key={project.n}>
             <a className={`work-art ${project.tone}`} href={project.href} target="_blank" rel="noreferrer" aria-label={`Open ${project.name}`}>
               <div className="art-grid" aria-hidden="true" />
               <BrandArtwork className="project-brand-art" alt="Grok-ore angular intelligence emblem" />
@@ -55,7 +55,7 @@ export default function Work() {
           </article>
         ))}
       </div>
-      <div className="blueprint-note">
+      <div className="blueprint-note" data-reveal="up">
         <span>MORE IN PROGRESS</span>
         <strong>Every experiment is a chance to discover a better way.</strong>
         <Link href="/contact">Start a conversation <ArrowUpRight size={14} /></Link>
