@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import BrandArtwork from "@/components/BrandArtwork";
+import PhotoPanel from "@/components/PhotoPanel";
 
 export default function Home() {
   return (
@@ -29,6 +30,27 @@ export default function Home() {
           <span className="micro-label">THE CORE IDEA</span>
           <h2>Technology is the medium.<br /><em>Intelligence is how we use it.</em></h2>
           <p>Curiosity is the starting point. Creation is the outcome.</p>
+        </div>
+      </section>
+
+      <section className="page-wrap home-visuals" data-reveal="up">
+        <div className="section-top"><span>IDEAS IN MOTION</span><span>INTELLIGENCE / CREATION / SYSTEMS</span></div>
+        <div className="home-photo-grid">
+          <PhotoPanel
+            src="https://images.unsplash.com/photo-1796057880433-077b42422fc5?auto=format&fit=crop&w=1500&q=82"
+            alt="Abstract neural network with interconnected blue and pink nodes"
+            label="INTELLIGENCE / CONNECTED THINKING"
+            photographer="Solen Feyissa"
+            sourceUrl="https://unsplash.com/photos/neural-network-with-interconnected-spheres-z4C8_KK6SbE"
+            className="home-photo-large"
+          />
+          <PhotoPanel
+            src="https://images.unsplash.com/photo-1754039984985-ef607d80113a?auto=format&fit=crop&w=1200&q=82"
+            alt="Developer workstation with source code displayed on multiple monitors"
+            label="ENGINEERING / BUILDING"
+            photographer="Jakub Żerdzicki"
+            sourceUrl="https://unsplash.com/photos/code-displayed-on-computer-screens-v-jFS1AsHXo"
+          />
         </div>
       </section>
 
