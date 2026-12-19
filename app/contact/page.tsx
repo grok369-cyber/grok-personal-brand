@@ -1,4 +1,5 @@
 import { ArrowUpRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
+import PhotoPanel from "@/components/PhotoPanel";
 
 const email = "grok369f@gmail.com";
 
@@ -15,6 +16,14 @@ export default function Contact() {
           <a className="contact-email" href={`mailto:${email}`}>{email}</a>
         </div>
       </div>
+      <PhotoPanel
+        src="https://images.unsplash.com/photo-1758873269811-4e62e346b4b7?auto=format&fit=crop&w=1800&q=82"
+        alt="Creative collaborators discussing a project and sharing ideas"
+        label="GOOD IDEAS GET BETTER WHEN THEY ARE SHARED"
+        photographer="Vitaly Gariev"
+        sourceUrl="https://unsplash.com/photos/diverse-team-collaborating-on-a-project-in-an-office-PSksbOVDhWk"
+        className="contact-photo"
+      />
       <div className="contact-socials" data-reveal="up">
         <a href="https://github.com/grok369-cyber"><Github /> GitHub <ArrowUpRight /></a>
         <a href="https://www.linkedin.com/"><Linkedin /> LinkedIn <ArrowUpRight /></a>
